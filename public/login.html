@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход — Альма Тьютор</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo" aria-label="Альма Тьютор — на главную">
+            <svg class="logo-mark" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+                <path d="M24 6 3 17l21 11 18-9.4V32h3V17L24 6z" fill="currentColor"/>
+                <path d="M9 22.5V31c0 4.4 6.7 8 15 8s15-3.6 15-8v-8.5l-15 7.9-15-7.9z" fill="currentColor" opacity=".75"/>
+            </svg>
+            <span class="logo-text">
+                <span class="logo-name">Альма Тьютор</span>
+                <span class="logo-tagline">репетиторы для студентов</span>
+            </span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">На главную</a>
+            <a href="register.html">Регистрация</a>
+        </nav>
+    </div>
+</header>
+
+<main class="auth-wrap">
+    <div class="auth-card">
+        <h1>Вход</h1>
+        <p class="auth-subtitle">Войдите в личный кабинет.</p>
+
+        <div class="msg" id="msg" role="alert"></div>
+
+        <form id="login-form" novalidate>
+            <div class="field">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+                <label for="password">Пароль</label>
+                <input id="password" name="password" type="password" autocomplete="current-password" required>
+            </div>
+            <button type="submit" class="btn">Войти</button>
+        </form>
+
+        <p class="auth-alt">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+    </div>
+</main>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — Альма Тьютор</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo" aria-label="Альма Тьютор — на главную">
+            <svg class="logo-mark" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+                <path d="M24 6 3 17l21 11 18-9.4V32h3V17L24 6z" fill="currentColor"/>
+                <path d="M9 22.5V31c0 4.4 6.7 8 15 8s15-3.6 15-8v-8.5l-15 7.9-15-7.9z" fill="currentColor" opacity=".75"/>
+            </svg>
+            <span class="logo-text">
+                <span class="logo-name">Альма Тьютор</span>
+                <span class="logo-tagline">репетиторы для студентов</span>
+            </span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">На главную</a>
+            <a href="#" id="logout-link">Выйти</a>
+        </nav>
+    </div>
+</header>
+
+<main class="auth-wrap">
+    <div class="auth-card auth-card--wide" id="cabinet" hidden>
+        <div class="profile-head">
+            <div>
+                <div class="profile-name" id="user-name"></div>
+                <div class="profile-email" id="user-email"></div>
+            </div>
+            <span class="badge" id="user-role"></span>
+        </div>
+
+        <div class="msg" id="msg" role="alert"></div>
+
+        <form id="profile-form">
+            <div class="field">
+                <label for="subject">Предмет</label>
+                <input id="subject" name="subject" type="text" placeholder="Например: Математический анализ">
+            </div>
+            <div class="field">
+                <label for="grade_level">Уровень / курс</label>
+                <input id="grade_level" name="grade_level" type="text" placeholder="Например: 1–2 курс, подготовка к экзамену">
+            </div>
+            <div class="field">
+                <label for="hourly_rate">Ставка, ₽/час (для репетиторов)</label>
+                <input id="hourly_rate" name="hourly_rate" type="number" min="0" step="50" placeholder="1000">
+            </div>
+            <div class="field">
+                <label for="contacts">Контакты для связи</label>
+                <input id="contacts" name="contacts" type="text" placeholder="Telegram, телефон и т.п.">
+            </div>
+            <div class="field">
+                <label for="bio">О себе</label>
+                <textarea id="bio" name="bio" placeholder="Коротко о себе, опыте и формате занятий"></textarea>
+            </div>
+            <div class="btn-row">
+                <button type="submit" class="btn">Сохранить</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="auth-card" id="not-logged" hidden>
+        <h1>Вы не авторизованы</h1>
+        <p class="auth-subtitle">Чтобы открыть кабинет, войдите или зарегистрируйтесь.</p>
+        <div class="btn-row">
+            <a class="btn" href="login.html" style="text-decoration:none">Войти</a>
+            <a class="btn btn--ghost" href="register.html" style="text-decoration:none">Регистрация</a>
+        </div>
+    </div>
+</main>
+
+<script src="js/cabinet.js"></script>
+</body>
+</html>

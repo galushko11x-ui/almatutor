@@ -1,0 +1,13 @@
+services:
+  almatutor:
+    build: .
+    container_name: almatutor
+    ports:
+      - "8000:8000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8000
+      DATA_DIR: /app/data
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
